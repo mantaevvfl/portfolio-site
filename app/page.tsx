@@ -19,19 +19,16 @@ export default function Home() {
       <main>
         <header className="wrap hero">
           <div>
-            <div className="hero-kicker">Software Engineer → iOS Developer</div>
+            <div className="hero-kicker">Software Engineer & iOS Developer</div>
             <h1>
-              I build systems that scale, and I&apos;m learning to build the apps
-              people hold in their hands.
+              I build apps that people hold in their hands and those that run behind the scenes.
             </h1>
             <p className="lede">
-              Four years engineering backend systems at RBC. Now focused on
-              native iOS development — SwiftUI, systems thinking, and a
-              builder&apos;s obsession with detail.
+              4 years of developing front-end and backend systems at RBC with experience in iOS development.
             </p>
             <div className="hero-cta">
               <a className="btn btn-primary" href="#work">
-                See the SwiftUI work
+                See the work
               </a>
               <a className="btn btn-secondary" href="#contact">
                 Get in touch
@@ -188,7 +185,7 @@ export default function Home() {
         <section id="contact">
           <div className="wrap contact-wrap">
             <div className="contact">
-              <h2>Let&apos;s talk.</h2>
+              <h2>Let&apos;s connect.</h2>
               <div className="contact-links">
                 <a href="mailto:mantaev.vfl@gmail.com">
                   mantaev.vfl@gmail.com
